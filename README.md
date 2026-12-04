@@ -1,11 +1,11 @@
-# Group3 Blackboard — Phase 1
+# Student and admin dashboards
 
-ASP.NET Core MVC (.NET 10), with Student and Admin Areas. Uses the conventional controller/view/layout pattern and Bootstrap, as requested. No database, EF Core, or authentication is included.
+A course project in C# and ASP.NET Core MVC. Two dashboards share one application and use separate Razor layouts, Bootstrap navigation, and routes for students and administrators. Phase 1 covers navigation and page layout. Accounts and persistence are outside its scope.
 
 ## Windows + VS Code setup
 
 1. Install the **.NET 10 SDK** and Visual Studio Code with the **C# Dev Kit** extension.
-2. Extract the ZIP. In VS Code choose **File > Open Folder**, then open **Group3 Blackboard** (the folder containing `Group3Blackboard.csproj`).
+2. Clone or download this repository. In VS Code, open the folder containing `Group3Blackboard.csproj`.
 3. Open **Terminal > New Terminal** and run:
 
    ```powershell
@@ -36,7 +36,7 @@ ASP.NET Core MVC (.NET 10), with Student and Admin Areas. Uses the conventional 
 
 Click **Admin** on the Student Dashboard to enter the Admin Dashboard. Click **View Site** on the Admin Dashboard to return. Resize the browser narrow and use the hamburger navigation toggle to test responsiveness.
 
-**Assignment interpretation:** The written requirement says Student navigation destinations should return `ContentResult`, including Home. Accordingly, the Student **Home** link returns plain text, while the **brand** and the root URL open the rendered Student Dashboard. This keeps the dashboard view and all required ContentResult endpoints separate. Admin navigation destinations also return plain text as required. Plain-text pages intentionally do not show the dashboard navbar; use your browser's Back button to return.
+The dashboard routes render Razor views. The other destinations return plain text to demonstrate MVC routing. Use the browser’s Back button to return from those pages.
 
 ## Structure
 
@@ -48,4 +48,3 @@ Click **Admin** on the Student Dashboard to enter the Admin Dashboard. Click **V
 - `wwwroot/css/site.css` — small layout adjustments
 - `Program.cs` — area and default routing
 
-**Reference limitation:** The CH07c Guitar Shop source code was not included in the upload, so its exact file-by-file conventions could not be inspected. This implementation follows the standard MVC Areas, controller, Razor, and Bootstrap techniques described in the assignment.
